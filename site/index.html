@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Station-to-station</title>
+<meta name="claude:search" content="A trip planner for hikes between Belgian railway stations, in Dutch, French and English. You pick a departure station, a final station and your times, and it lists the hikes that fit in the day with trains, a map, an elevation profile and a GPX file. Cheerful illustrated look with hills and a red train.">
+<meta name="description" content="Zoek wandelingen tussen Belgische stations die in je dag passen, met de treinen erbij. Randonnées de gare en gare. Hikes between Belgian railway stations.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#bfe7ff">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#results" data-t="skip"></a>
+<header class="hero">
+  <div class="bar wrap">
+    <p class="brand"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#1e2a5a"/><path d="M6 31c5-9 9-9 14-3s10 5 18-9" fill="none" stroke="#ffc93c" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 7"/><circle cx="7" cy="30" r="5" fill="#ff6b4a"/><circle cx="37" cy="18" r="5" fill="#ff6b4a"/></svg>Station-to-station</p>
+    <div class="langs" id="langs" role="group"></div>
+  </div>
+  <div class="wrap headline">
+    <h1 data-t="h1"></h1>
+    <p data-t="lead"></p>
+  </div>
+  <svg class="scene" viewBox="0 0 1600 470" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a7e3c4"/><stop offset="1" stop-color="#7fd3b0"/></linearGradient>
+      <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7bd67f"/><stop offset="1" stop-color="#43b973"/></linearGradient>
+      <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4cc27a"/><stop offset="1" stop-color="#239a62"/></linearGradient>
+      <g id="tree"><rect x="-4" y="-22" width="8" height="24" fill="#8a5a3c"/><ellipse cx="0" cy="-46" rx="24" ry="32" fill="#1d8a57"/><path d="M0-78a24 32 0 0 0-14 58 26 34 0 0 1 14-58" fill="#58c988"/></g>
+      <g id="fir"><rect x="-4" y="-14" width="8" height="16" fill="#8a5a3c"/><path d="M0-88 26-40H14L32-12H-32L-14-40H-26Z" fill="#167a55"/><path d="M0-88-26-40H-14L-32-12H-8Z" fill="#2ba06f"/></g>
+      <g id="house"><path d="M0 0V-34L24-56 48-34V0Z" fill="#fff6e6"/><path d="M24-56 48-34V0H30V-51Z" fill="#ffe0c2"/><path d="M-5-32 24-60 53-32" fill="none" stroke="#e8505b" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><rect x="9" y="-26" width="10" height="11" fill="#5bb8ee"/><rect x="29" y="-20" width="11" height="20" fill="#1e2a5a"/></g>
+      <g id="car"><path d="M0-58q0-10 10-10H190q10 0 10 10V-14H0Z" fill="#ff6b4a"/><path d="M0-30H200V-14H0Z" fill="#d94a35"/><path d="M0-34H200v5H0Z" fill="#fff"/><g fill="#d9f2ff"><rect x="14" y="-58" width="26" height="19" rx="5"/><rect x="50" y="-58" width="26" height="19" rx="5"/><rect x="124" y="-58" width="26" height="19" rx="5"/><rect x="160" y="-58" width="26" height="19" rx="5"/></g><rect x="87" y="-59" width="26" height="42" rx="5" fill="#ffc93c"/><path d="M100-59v42" stroke="#d99a1c" stroke-width="2"/><g fill="#1e2a5a"><circle cx="34" cy="-10" r="10"/><circle cx="60" cy="-10" r="10"/><circle cx="140" cy="-10" r="10"/><circle cx="166" cy="-10" r="10"/></g></g>
+    </defs>
+    <circle cx="1290" cy="104" r="104" fill="#ffe58f" opacity=".55"/><circle cx="1290" cy="104" r="68" fill="#ffc93c"/>
+    <g class="clouds" fill="#fff"><path d="M905 96a26 26 0 0 1 48-14 34 34 0 0 1 62 8 22 22 0 0 1 4 43H912a19 19 0 0 1-7-37Z"/><path d="M1432 176a20 20 0 0 1 37-11 27 27 0 0 1 49 7 17 17 0 0 1 3 33h-84a15 15 0 0 1-5-29Z"/></g>
+    <path d="M0 300C170 205 300 215 470 275S790 330 960 245s330-95 640 25V470H0Z" fill="url(#g1)"/>
+    <g transform="translate(1085 236)"><path d="M0 0V-34L20-52 40-34V0Z" fill="#fff6e6"/><path d="M40 0V-78L52-108 64-78V0Z" fill="#fff6e6"/><path d="M52-108 64-78V0H54Z" fill="#ffe0c2"/><path d="M38-76 52-112 66-76Z" fill="#6c5bb5"/><path d="M-4-32 20-55 44-32Z" fill="#e8505b"/><circle cx="52" cy="-60" r="5" fill="#1e2a5a"/></g>
+    <use href="#house" transform="translate(1160 240) scale(.75)"/><use href="#house" transform="translate(1212 238) scale(.62)"/>
+    <path d="M0 350C200 290 370 300 560 340s360 20 560-20 320-20 480 10V470H0Z" fill="url(#g2)"/>
+    <path d="M0 372H1600" stroke="#f4e3bd" stroke-width="15"/><path d="M0 366H1600M0 372H1600" stroke="#7b5b46" stroke-width="3"/>
+    <g class="train"><use href="#car" transform="translate(0 366)"/><use href="#car" transform="translate(208 366)"/><g transform="translate(416 366)"><path d="M0-58q0-10 10-10H128q42 2 58 54H0Z" fill="#ff6b4a"/><path d="M0-30H181l5 16H0Z" fill="#d94a35"/><path d="M0-34H178l2 5H0Z" fill="#fff"/><path d="M128-60q26 4 38 23h-38Z" fill="#1e2a5a"/><g fill="#d9f2ff"><rect x="14" y="-58" width="26" height="19" rx="5"/><rect x="50" y="-58" width="26" height="19" rx="5"/></g><rect x="87" y="-59" width="26" height="42" rx="5" fill="#ffc93c"/><circle cx="174" cy="-22" r="5" fill="#ffe58f"/><g fill="#1e2a5a"><circle cx="34" cy="-10" r="10"/><circle cx="60" cy="-10" r="10"/><circle cx="136" cy="-10" r="10"/></g></g></g>
+    <path d="M0 420C240 368 420 392 640 412s420-44 960-22V470H0Z" fill="url(#g3)"/>
+    <use href="#fir" transform="translate(70 408)"/><use href="#fir" transform="translate(128 402) scale(.8)"/><use href="#tree" transform="translate(1440 400)"/><use href="#tree" transform="translate(1504 402) scale(1.25)"/><use href="#fir" transform="translate(1390 398) scale(.7)"/>
+    <g transform="translate(1200 400)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-2-32-14-2M0-32 14-4" stroke="#1e2a5a" stroke-width="9"/><path d="M-14-2h9M14-4h9" stroke="#8a3b2a" stroke-width="8"/><path d="M0-66V-34" stroke="#ff9ebb" stroke-width="22"/><path d="M-15-66v24" stroke="#6c5bb5" stroke-width="17"/><path d="M2-60 20-46" stroke="#ff9ebb" stroke-width="8"/><path d="M20-52 30 0" stroke="#7b5b46" stroke-width="4"/><circle cx="3" cy="-88" r="11" fill="#ffd3b0"/><path d="M-10-92q12-16 25-2" stroke="#ffc93c" stroke-width="8"/></g>
+  </svg>
+</header>
+<main>
+  <form class="ticket wrap" id="form" autocomplete="off">
+    <div class="stub"><label for="date" data-t="date"></label><input type="date" id="date" required></div>
+    <div class="part">
+      <div class="f st"><label for="o" data-t="from"></label><input id="o" type="text" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="o-l" spellcheck="false"><ul id="o-l" role="listbox" hidden></ul></div>
+      <div class="f"><label for="t0" data-t="dep"></label><input type="time" id="t0" required></div>
+    </div>
+    <div class="part">
+      <div class="f st"><label for="d" data-t="to"></label><input id="d" type="text" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="d-l" spellcheck="false"><ul id="d-l" role="listbox" hidden></ul></div>
+      <div class="f"><label for="t1" data-t="ret"></label><input type="time" id="t1" required></div>
+    </div>
+    <p class="service" id="service" role="status"></p>
+  </form>
+  <section class="wrap" id="results" tabindex="-1">
+    <div class="top">
+      <h2 id="count" aria-live="polite"></h2>
+      <div class="tools">
+        <label for="sort" data-t="sort"></label><select id="sort"></select>
+        <button type="button" class="chip only-s" id="ftog" aria-expanded="false" aria-controls="filters"></button>
+        <div class="seg only-s" id="views" role="group"></div>
+      </div>
+    </div>
+    <div id="filters" class="filters"></div>
+    <div class="cols" id="cols">
+      <div class="list" id="list"></div>
+      <div class="mapbox" id="mapbox">
+        <svg id="map" role="img"></svg>
+        <div class="zoom" id="zoom"></div>
+        <p id="mapnote"></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <h2 data-t="aboutH"></h2>
+  <div class="about" id="about"></div>
+  <h3 data-t="src"></h3>
+  <p class="src">Source: <a href="https://data.belgianmobility.io">NMBS-SNCB – Open Data</a> – 23/12/2026 (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://overturemaps.org">Overture Maps Foundation</a> (ODbL). <a href="https://github.com/iRail/stations">iRail stations</a>. Copernicus DEM: © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. Fredoka, Figtree (OFL).</p>
+</div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
